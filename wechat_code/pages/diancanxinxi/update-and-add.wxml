@@ -1,0 +1,84 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">菜品名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.caipinmingcheng==true}}"  placeholder="菜品名称" model:value="{{caipinmingcheng}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">菜品分类</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.caipinfenlei==true}}"  placeholder="菜品分类" model:value="{{caipinfenlei}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">口味</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.kouwei==true}}"  placeholder="口味" model:value="{{kouwei}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">用户账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuzhanghao==true}}"  placeholder="用户账号" model:value="{{yonghuzhanghao}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">用户姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuxingming==true}}"  placeholder="用户姓名" model:value="{{yonghuxingming}}" />
+    </view>
+
+<view class="item-box"  >
+    <view class="item-label">菜品详情</view>
+
+    <textarea model:value="{{caipinxiangqing}}" placeholder="菜品详情"    disabled="true"   data-info="{{caipinxiangqing}}" maxlength="300" id="caipinxiangqing"></textarea>
+</view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>
